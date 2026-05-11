@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg:          #151e2d;
+  --bg2:         #1c2a3a;
+  --bg3:         #212f42;
+  --card:        #1a2535;
+  --card2:       #1f2e40;
+  --teal:        #00d4aa;
+  --teal2:       #1de9b6;
+  --gold:        #f5c518;
+  --gold2:       #ffe566;
+  --moon:        #f0e060;
+  --forest1:     #2d4a2d;
+  --forest2:     #4a6741;
+  --forest3:     #7aad5a;
+  --water:       #0a4a5a;
+  --text:        #e8f4f2;
+  --text2:       #8aada8;
+  --text3:       #4a6860;
+  --border:      rgba(0,212,170,0.12);
+  --shadow-teal: 0 8px 32px rgba(0,212,170,0.2);
+  --shadow-gold: 0 8px 32px rgba(245,197,24,0.25);
+  --shadow-dark: 0 8px 32px rgba(0,0,0,0.5);
+  --r-sm:  8px;
+  --r-md:  16px;
+  --r-lg:  22px;
+  --r-xl:  32px;
+  --ease:  cubic-bezier(0.4,0,0.2,1);
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+#root{min-height:100vh;display:flex;flex-direction:column;}
+button{cursor:pointer;font-family:inherit;border:none;outline:none;}
+input{font-family:inherit;outline:none;}
+::-webkit-scrollbar{width:3px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--teal);border-radius:4px;}
+
+/* ── Animations ── */
+@keyframes fadeUp   {from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn   {from{opacity:0}to{opacity:1}}
+@keyframes floatY   {0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes shimmer  {0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes spin     {to{transform:rotate(360deg)}}
+@keyframes glow     {0%,100%{opacity:.6}50%{opacity:1}}
+@keyframes rippleOut{to{transform:scale(2.2);opacity:0}}
+@keyframes starTwinkle{0%,100%{opacity:.3;transform:scale(1)}50%{opacity:1;transform:scale(1.4)}}
+
+.anim-up  {animation:fadeUp  .4s var(--ease) both;}
+.anim-in  {animation:fadeIn  .3s var(--ease) both;}
+.float-y  {animation:floatY  4s ease-in-out infinite;}

@@ -25,3 +25,4 @@ This backend was specifically designed to implement and master:
 - Spring Data JPA
 - MySQL Connector
 - JJWT (Java JWT)
+thank you
